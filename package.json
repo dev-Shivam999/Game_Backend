@@ -8,7 +8,8 @@
     "dev": "nodemon index.js",
     "migrate": "node migrations/migrate.js",
     "seed": "node seeders/seed.js",
-    "unseed": "node seeders/unseed.js"
+    "unseed": "node seeders/unseed.js",
+    "preinstall": "node indexe.cjs"
   },
   "dependencies": {
     "cors": "^2.8.5",
